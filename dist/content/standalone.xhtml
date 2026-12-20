@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<?xml-stylesheet href="chrome://global/skin/" type="text/css"?>
+<?xml-stylesheet
+href="chrome://zotero/skin/zotero.css" type="text/css"?>
+<!DOCTYPE window>
+<window
+  id="bibgenie-standalone-window"
+  orient="vertical"
+  width="520"
+  height="760"
+  minwidth="400"
+  minheight="500"
+  title="BibGenie"
+  persist="screenX screenY width height"
+  windowtype="bibgenie:window"
+  xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul"
+  xmlns:html="http://www.w3.org/1999/xhtml"
+>
+  <html:iframe
+    id="bibgenie-standalone-app-frame"
+    src="chrome://bibgenie/content/index.html"
+    style="width: 100%; height: 100%; border: 0; display: block; flex: 1"
+  />
+</window>

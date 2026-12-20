@@ -1,0 +1,9 @@
+bibgenie-startup-begin = 插件加载中
+bibgenie-startup-finish = 插件已就绪
+bibgenie-screenshot-select-hint = 拖动鼠标选择区域，按 Enter 截取整个窗口，按 Esc 取消
+bibgenie-screenshot-cancel = 取消
+bibgenie-screenshot-confirm = 确认
+bibgenie-image-preview-download = 下载
+bibgenie-image-preview-close = 关闭
+bibgenie-image-preview-alt = 图片预览
+bibgenie-image-preview-save-title = 图片另存为

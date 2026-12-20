@@ -1,0 +1,9 @@
+bibgenie-startup-begin = Addon is loading
+bibgenie-startup-finish = Addon is ready
+bibgenie-screenshot-select-hint = Drag to select, Enter to capture the full window, Esc to cancel
+bibgenie-screenshot-cancel = Cancel
+bibgenie-screenshot-confirm = Confirm
+bibgenie-image-preview-download = Download
+bibgenie-image-preview-close = Close
+bibgenie-image-preview-alt = Image preview
+bibgenie-image-preview-save-title = Save Image As
