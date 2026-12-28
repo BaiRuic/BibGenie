@@ -103,10 +103,18 @@ async function startup({ id, version, resourceURI, rootURI }, reason) {
     ["content", "bibgenie", rootURI + "content/"],
   ]);
 
-  Services.scriptloader.loadSubScript(
-    `${rootURI}/content/scripts/bibgenie.js`,
-    createPluginContext(rootURI),
-  );
+  // 通过已注册的 chrome URL 加载主脚本：Firefox 153 拒绝从 XPI 的 jar:/file: URI
+  // 直接 loadSubScript。传入 ignoreCache 避免插件重载/更新后命中同 URL 的脚本缓存。
+  const mainScriptURL = "chrome://bibgenie/content/scripts/bibgenie.js";
+  const pluginContext = createPluginContext(rootURI);
+  if (typeof Services.scriptloader.loadSubScriptWithOptions === "function") {
+    Services.scriptloader.loadSubScriptWithOptions(mainScriptURL, {
+      target: pluginContext,
+      ignoreCache: true,
+    });
+  } else {
+    Services.scriptloader.loadSubScript(mainScriptURL, pluginContext);
+  }
   await Zotero.BibGenie.hooks.onStartup();
 }
 
@@ -116,6 +124,20 @@ async function onMainWindowLoad({ window }, reason) {
 
 async function onMainWindowUnload({ window }, reason) {
   await Zotero.BibGenie?.hooks.onMainWindowUnload(window);
+}
+
+async function onLibraryViewLoad({ window, libraryView }, reason) {
+  await Zotero.BibGenie?.hooks.onLibraryViewLoad?.(
+    window,
+    libraryView,
+  );
+}
+
+async function onLibraryViewUnload({ window, libraryView }, reason) {
+  await Zotero.BibGenie?.hooks.onLibraryViewUnload?.(
+    window,
+    libraryView,
+  );
 }
 
 async function shutdown({ id, version, resourceURI, rootURI }, reason) {

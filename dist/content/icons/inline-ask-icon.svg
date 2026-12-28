@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="28 32 1175 1175" fill="none">
+  <style>
+    .bg-stroke { stroke: #6b6b6b; }
+    .bg-fill { fill: #6b6b6b; }
+    .bg-accent-fill { fill: #764dd6; }
+    @media (prefers-color-scheme: dark) {
+      .bg-stroke { stroke: #d1d1d1; }
+      .bg-fill { fill: #d1d1d1; }
+      .bg-accent-fill { fill: #9d7ef2; }
+    }
+  </style>
+  <path class="bg-stroke" d="M1154 615V1003C1154 1072 1101 1124 1030 1124L387 1125C311 1125 272 1120 262 1107C251 1094 265 1078 278 1056C320 990 319 943 287 907C256 872 223 883 181 900C142 916 111 914 93 891C64 854 82 810 115 773C160 721 215 692 230 643C241 608 226 578 218 544C193 433 234 313 315 231C391 154 489 114 586 114C635 114 680 122 720 137" stroke-width="88" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="bg-fill">
+    <ellipse cx="423.5" cy="510.5" rx="58" ry="85" transform="rotate(12 423.5 510.5)"/>
+    <ellipse cx="677.5" cy="547" rx="56" ry="82" transform="rotate(12 677.5 547)"/>
+    <path d="M488 598C496 591 504 594 511 602C526 618 550 621 568 609C576 603 586 606 591 614C596 623 591 633 582 639C553 660 512 652 491 632C482 621 480 607 488 598Z"/>
+  </g>
+  <path class="bg-accent-fill" d="M975 72C990 202 1042 256 1196 300C1042 344 990 398 975 528C960 398 908 344 754 300C908 256 960 202 975 72Z"/>
+</svg>

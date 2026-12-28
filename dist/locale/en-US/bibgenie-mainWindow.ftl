@@ -1,2 +1,12 @@
 bibgenie-menuHelp-openUserGuide =
     .label = Open BibGenie User Guide
+bibgenie-menu-addToChat =
+    .label = Add to Chat
+bibgenie-menu-relatedChats =
+    .label = Related Chats
+bibgenie-toolbar-openBibGenie =
+    .title = Open BibGenie
+bibgenie-toolbar-bringWindowToFront =
+    .title = Bring BibGenie window to front
+bibgenie-toolbar-closeSidebar =
+    .title = Close BibGenie sidebar

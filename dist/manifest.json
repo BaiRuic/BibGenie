@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "BibGenie",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "description": "The Ultimate AI Assistant for Your Research Journey in Zotero",
   "homepage_url": "https://www.bibgenie.com",
   "author": "BibGenie Team",
@@ -14,7 +14,7 @@
       "id": "bibgenie@outlook.com",
       "update_url": "https://github.com/BaiRuic/BibGenie/releases/download/release/update.json",
       "strict_min_version": "8.0",
-      "strict_max_version": "10.0.*"
+      "strict_max_version": "11.0.*"
     }
   }
 }

@@ -1,2 +1,12 @@
 bibgenie-menuHelp-openUserGuide =
-    .label = Open BibGenie User Guide
+    .label = 打开 BibGenie 使用指南
+bibgenie-menu-addToChat =
+    .label = 添加到对话
+bibgenie-menu-relatedChats =
+    .label = 相关对话
+bibgenie-toolbar-openBibGenie =
+    .title = 打开 BibGenie
+bibgenie-toolbar-bringWindowToFront =
+    .title = 将 BibGenie 窗口置于前台
+bibgenie-toolbar-closeSidebar =
+    .title = 关闭 BibGenie 侧边栏
